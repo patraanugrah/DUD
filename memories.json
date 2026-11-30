@@ -1,9 +1,734 @@
 {
-  "media": [
-    {
-      "name": "kenangan-9-20251010_190538.jpg",
-      "src": "kenangan-9-20251010_190538.jpg",
-      "type": "image"
-    }
-  ]
+    "media":  [
+                  {
+                      "name":  "0e7e7a7b-8c9d-4bee-9a03-95cd439c6619.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/0e7e7a7b-8c9d-4bee-9a03-95cd439c6619.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "1000147145.jpg",
+                      "src":  "1000147145.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20250102_121944.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/20250102_121944.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "20250102_132803.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/20250102_132803.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "20250124_180539.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/20250124_180539.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "20250410_150222.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/20250410_150222.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "20250904_104933.jpg",
+                      "src":  "20250904_104933.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20251010_190316_243.jpg",
+                      "src":  "20251010_190316_243.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20251010_190316_243.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/20251010_190316_243.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "20251010_190526.jpg",
+                      "src":  "20251010_190526.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20251010_190538.jpg",
+                      "src":  "20251010_190538.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20251010_190616.jpg",
+                      "src":  "20251010_190616.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20251010_190620.jpg",
+                      "src":  "20251010_190620.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20251019_191323.jpg",
+                      "src":  "20251019_191323.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20251019_191611.jpg",
+                      "src":  "20251019_191611.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20251019_191644.jpg",
+                      "src":  "20251019_191644.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20251031_163104.jpg",
+                      "src":  "20251031_163104.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20251031_165129.jpg",
+                      "src":  "20251031_165129.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260112_214719.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/20260112_214719.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "20260801211738586.jpg",
+                      "src":  "20260801211738586.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260814_181838.jpg",
+                      "src":  "20260814_181838.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260814_181922.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/20260814_181922.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "20260818_183443.jpg",
+                      "src":  "20260818_183443.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260825_195327.jpg",
+                      "src":  "20260825_195327.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260825_195342.jpg",
+                      "src":  "20260825_195342.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260825_195357.jpg",
+                      "src":  "20260825_195357.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260825_213844.jpg",
+                      "src":  "20260825_213844.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260827_205727.jpg",
+                      "src":  "20260827_205727.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260827_210330.jpg",
+                      "src":  "20260827_210330.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260830_225501.jpg",
+                      "src":  "20260830_225501.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "2026-09-01-231421162.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/2026-09-01-231421162.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "2026-09-01-232123514.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/2026-09-01-232123514.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "20260905_172920.jpg",
+                      "src":  "20260905_172920.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260905_214911.jpg",
+                      "src":  "20260905_214911.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260905_215023.jpg",
+                      "src":  "20260905_215023.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260914_190057.jpg",
+                      "src":  "20260914_190057.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260915_182857.jpg",
+                      "src":  "20260915_182857.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260915_182901.jpg",
+                      "src":  "20260915_182901.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260916_142124.jpg",
+                      "src":  "20260916_142124.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260917_144729.jpg",
+                      "src":  "20260917_144729.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260919_203546.jpg",
+                      "src":  "20260919_203546.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260920_172426.jpg",
+                      "src":  "20260920_172426.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260920_192906.jpg",
+                      "src":  "20260920_192906.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260927_094649.jpg",
+                      "src":  "20260927_094649.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260929_154420.jpg",
+                      "src":  "20260929_154420.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20260929_195311.jpg",
+                      "src":  "20260929_195311.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "2026-09-29-004030018.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/2026-09-29-004030018.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "20260930_171552.jpg",
+                      "src":  "20260930_171552.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261003_125329.jpg",
+                      "src":  "20261003_125329.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261007_175821.jpg",
+                      "src":  "20261007_175821.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261007_184714.jpg",
+                      "src":  "20261007_184714.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261008_221453.jpg",
+                      "src":  "20261008_221453.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261008_221702(1).jpg",
+                      "src":  "20261008_221702(1).jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "2026-10-26-205500676.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/2026-10-26-205500676.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "20261030_175747.jpg",
+                      "src":  "20261030_175747.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261108_173657.jpg",
+                      "src":  "20261108_173657.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261108_173935(1).jpg",
+                      "src":  "20261108_173935(1).jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261108_175110.jpg",
+                      "src":  "20261108_175110.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261108_220014.jpg",
+                      "src":  "20261108_220014.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261110_120736.jpg",
+                      "src":  "20261110_120736.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261115_075844.jpg",
+                      "src":  "20261115_075844.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261115_083548.jpg",
+                      "src":  "20261115_083548.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261115_083604.jpg",
+                      "src":  "20261115_083604.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "20261119_142120.jpg",
+                      "src":  "20261119_142120.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "302f267c-e8b7-4730-abe1-c9052d8bf60a.png",
+                      "src":  "302f267c-e8b7-4730-abe1-c9052d8bf60a.png",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "3518b465-12e4-427d-9c99-dc9799b1f6a7.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/3518b465-12e4-427d-9c99-dc9799b1f6a7.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "394d5882-8b9f-4187-86c0-8f208bfb8507-1(1).png",
+                      "src":  "394d5882-8b9f-4187-86c0-8f208bfb8507-1(1).png",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "5ebf1d3df19a9f18aec419cdb2168f62_0.webp",
+                      "src":  "5ebf1d3df19a9f18aec419cdb2168f62_0.webp",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "6fc52367-0634-4a31-aaf5-c95d7d29d4cb.png",
+                      "src":  "6fc52367-0634-4a31-aaf5-c95d7d29d4cb.png",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "9f7157d8901653a8717955ebe748833d_0.webp",
+                      "src":  "9f7157d8901653a8717955ebe748833d_0.webp",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "b2d16c42-3dc3-4365-be45-f89959a363ff.png",
+                      "src":  "b2d16c42-3dc3-4365-be45-f89959a363ff.png",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "ccd3aa8076a47f881b46fbd3f8c25d1f.jpeg",
+                      "src":  "ccd3aa8076a47f881b46fbd3f8c25d1f.jpeg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "CPR09926.JPG",
+                      "src":  "CPR09926.JPG",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "dreambooth-joxg2u-0.gif",
+                      "src":  "dreambooth-joxg2u-0.gif",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "dreambooth-joxg2u-0.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/dreambooth-joxg2u-0.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "dreambooth-joxg2u-0.png",
+                      "src":  "dreambooth-joxg2u-0.png",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "dreambooth-joxg2u-0.png.jpg",
+                      "src":  "dreambooth-joxg2u-0.png.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "dreambooth-joxg2u-0-1.gif",
+                      "src":  "dreambooth-joxg2u-0-1.gif",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "dreambooth-joxg2u-0-1.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/dreambooth-joxg2u-0-1.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "dreambooth-joxg2u-0-1.png",
+                      "src":  "dreambooth-joxg2u-0-1.png",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "dreambooth-joxg2u-0-2.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/dreambooth-joxg2u-0-2.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "dreambooth-joxg2u-0-3.png",
+                      "src":  "dreambooth-joxg2u-0-3.png",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG_0350_20251010_190152_3600.jpeg",
+                      "src":  "IMG_0350_20251010_190152_3600.jpeg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG_0351_20251010_190203_3600.jpeg",
+                      "src":  "IMG_0351_20251010_190203_3600.jpeg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG_0355_20251010_190245_o_3600.jpg",
+                      "src":  "IMG_0355_20251010_190245_o_3600.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG_20241125_225016_980.webp",
+                      "src":  "IMG_20241125_225016_980.webp",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG_20260419_075126_059.webp",
+                      "src":  "IMG_20260419_075126_059.webp",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG_20260610_190726_070.webp",
+                      "src":  "IMG_20260610_190726_070.webp",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG_20260610_190812_833.webp",
+                      "src":  "IMG_20260610_190812_833.webp",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20250119-WA0036.jpg",
+                      "src":  "IMG-20250119-WA0036.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20250514-WA0049.jpg",
+                      "src":  "IMG-20250514-WA0049.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20250911-WA0018.jpg",
+                      "src":  "IMG-20250911-WA0018.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20250911-WA0019.jpg",
+                      "src":  "IMG-20250911-WA0019.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260206-WA0027.jpg",
+                      "src":  "IMG-20260206-WA0027.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260206-WA0029.jpg",
+                      "src":  "IMG-20260206-WA0029.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260206-WA0035.jpg",
+                      "src":  "IMG-20260206-WA0035.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260206-WA0039.jpg",
+                      "src":  "IMG-20260206-WA0039.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260206-WA0041.jpg",
+                      "src":  "IMG-20260206-WA0041.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260414-WA0042.jpg",
+                      "src":  "IMG-20260414-WA0042.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260414-WA0043.jpg",
+                      "src":  "IMG-20260414-WA0043.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260414-WA0044.jpg",
+                      "src":  "IMG-20260414-WA0044.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260414-WA0051.jpg",
+                      "src":  "IMG-20260414-WA0051.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260729-WA0001.jpg",
+                      "src":  "IMG-20260729-WA0001.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260805-WA0023.jpg",
+                      "src":  "IMG-20260805-WA0023.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260805-WA0031.jpg",
+                      "src":  "IMG-20260805-WA0031.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260808-WA0013.jpg",
+                      "src":  "IMG-20260808-WA0013.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260808-WA0052.jpg",
+                      "src":  "IMG-20260808-WA0052.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260828-WA0010.jpg",
+                      "src":  "IMG-20260828-WA0010.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260910-WA0033.jpg",
+                      "src":  "IMG-20260910-WA0033.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260913-WA0004.jpg",
+                      "src":  "IMG-20260913-WA0004.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260915-WA0070.jpg",
+                      "src":  "IMG-20260915-WA0070.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260929-WA0103.jpg",
+                      "src":  "IMG-20260929-WA0103.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20260929-WA0105.jpg",
+                      "src":  "IMG-20260929-WA0105.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20261003-WA0021.jpg",
+                      "src":  "IMG-20261003-WA0021.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20261013-WA0058.jpg",
+                      "src":  "IMG-20261013-WA0058.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20261019-WA0018.jpg",
+                      "src":  "IMG-20261019-WA0018.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20261024-WA0106.jpg",
+                      "src":  "IMG-20261024-WA0106.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20261031-WA0048.jpg",
+                      "src":  "IMG-20261031-WA0048.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20261031-WA0049.jpg",
+                      "src":  "IMG-20261031-WA0049.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20261102-WA0048.jpg",
+                      "src":  "IMG-20261102-WA0048.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20261102-WA0050.jpg",
+                      "src":  "IMG-20261102-WA0050.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20261106-WA0047.jpg",
+                      "src":  "IMG-20261106-WA0047.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20261106-WA0078(1).jpg",
+                      "src":  "IMG-20261106-WA0078(1).jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20261113-WA0086.jpg",
+                      "src":  "IMG-20261113-WA0086.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "IMG-20261113-WA0090.jpg",
+                      "src":  "IMG-20261113-WA0090.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "kenangan-9-20251010_190538.jpg",
+                      "src":  "kenangan-9-20251010_190538.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "motion_photo_2900257713153021413.jpg",
+                      "src":  "motion_photo_2900257713153021413.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "motion_photo_5345669410272634346.jpg",
+                      "src":  "motion_photo_5345669410272634346.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "motion_photo_8792924298948041672.jpg",
+                      "src":  "motion_photo_8792924298948041672.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "Screenshot_20260826_173748_Photos.jpg",
+                      "src":  "Screenshot_20260826_173748_Photos.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "Screenshot_20260826_173823_Photos.jpg",
+                      "src":  "Screenshot_20260826_173823_Photos.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "Screenshot_20260826_173906_Photos.jpg",
+                      "src":  "Screenshot_20260826_173906_Photos.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "Screenshot_20260826_173937_Photos.jpg",
+                      "src":  "Screenshot_20260826_173937_Photos.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "Screenshot_20260826_174000_Photos.jpg",
+                      "src":  "Screenshot_20260826_174000_Photos.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "Screenshot_20260826_174027_Photos.jpg",
+                      "src":  "Screenshot_20260826_174027_Photos.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "Screenshot_20260826_174113_Photos.jpg",
+                      "src":  "Screenshot_20260826_174113_Photos.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "Screenshot_20260826_174143_Photos.jpg",
+                      "src":  "Screenshot_20260826_174143_Photos.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "Screenshot_20260826_174347_Photos.jpg",
+                      "src":  "Screenshot_20260826_174347_Photos.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "Screenshot_20260826_174811_Photos.jpg",
+                      "src":  "Screenshot_20260826_174811_Photos.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "Screenshot_20260912_142848_WhatsApp - Copy.jpg",
+                      "src":  "Screenshot_20260912_142848_WhatsApp - Copy.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "Screenshot_20260912_142848_WhatsApp.jpg",
+                      "src":  "Screenshot_20260912_142848_WhatsApp.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "Screenshot_20260919_215546_TikTok.jpg",
+                      "src":  "Screenshot_20260919_215546_TikTok.jpg",
+                      "type":  "image"
+                  },
+                  {
+                      "name":  "VID_20260205_062758_114.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/VID_20260205_062758_114.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "VID_20260205_062805_898.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/VID_20260205_062805_898.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "VID-20260206-WA0033.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/VID-20260206-WA0033.mp4",
+                      "type":  "video"
+                  },
+                  {
+                      "name":  "VID-20260206-WA0037.mp4",
+                      "src":  "https://github.com/patraanugrah/DUD/releases/download/media-2026-11/VID-20260206-WA0037.mp4",
+                      "type":  "video"
+                  }
+              ]
 }
